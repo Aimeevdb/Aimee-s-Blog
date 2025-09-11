@@ -65,3 +65,57 @@ footer {
   flex: 1;
   min-width: 250px;
 }
+/* Base font sizes */
+body {
+  font-size: 1rem; /* 16px */
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+.tagline {
+  font-size: 1.2rem;
+}
+
+/* Responsive typography for tablets */
+@media (max-width: 768px) {
+  body {
+    font-size: 0.95rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .tagline {
+    font-size: 1rem;
+  }
+}
+
+/* Responsive typography for phones */
+@media (max-width: 480px) {
+  body {
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  .tagline {
+    font-size: 0.95rem;
+  }
+}
